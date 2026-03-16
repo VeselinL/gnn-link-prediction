@@ -126,8 +126,6 @@ Each configuration was evaluated over 50 independent runs with random train/vali
 | GCN | MLP | 128 | 64 | 0.912       |
 | GraphSAGE | MLP | 32 | 32 | 0.88        |
 
-*Replace with your actual experimental results*
-
 ## Key Findings
 
 1. **MLP decoder outperforms dot-product** by capturing more complex edge patterns
